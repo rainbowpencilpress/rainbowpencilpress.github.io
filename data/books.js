@@ -283,7 +283,7 @@ window.RPP = {
       subtitle: "50 Cozy Designs with Snowmen, Penguins, Polar Bears and Hot Cocoa",
       category: "coloring",
       number: 4,
-      asin: "",
+      asin: "B0HTC686GG",
       cover: "assets/covers/winter-coloring.webp",
       previews: [
         "assets/previews/winter-coloring-1.webp",

@@ -277,6 +277,33 @@ window.RPP = {
       review: "christmas-coloring/"
     },
 
+    {
+      id: "winter-coloring",
+      title: "Winter Coloring Book for Kids",
+      subtitle: "50 Cozy Designs with Snowmen, Penguins, Polar Bears and Hot Cocoa",
+      category: "coloring",
+      number: 4,
+      asin: "",
+      cover: "assets/covers/winter-coloring.webp",
+      previews: [
+        "assets/previews/winter-coloring-1.webp",
+        "assets/previews/winter-coloring-2.webp",
+        "assets/previews/winter-coloring-3.webp",
+        "assets/previews/winter-coloring-4.webp"
+      ],
+      ages: "4–6",
+      pages: 120,
+      size: "8.5 × 11 in paperback",
+      added: "2026-11-30",
+      description: "50 cozy winter pages to color, from December to February! Snowmen, penguin pals, polar bears and arctic friends, snow day fun with sleds and skates, and warm mugs of hot cocoa, in 5 themed sections.",
+      highlights: [
+        "50 winter designs in 5 themes: snowmen, penguins, polar bears and arctic friends, snow day fun, cozy winter",
+        "No holidays inside, so it fits the whole winter season",
+        "Big, bold, simple designs on single-sided pages",
+        "A Test Your Colors page and a Coloring Champion certificate"
+      ],
+      review: "winter-coloring/"
+    },
     /* NEW BOOKS: tools/add_book.py inserts new entries here */
   ],
 

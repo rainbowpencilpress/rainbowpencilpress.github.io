@@ -304,6 +304,34 @@ window.RPP = {
       ],
       review: "winter-coloring/"
     },
+
+    {
+      id: "valentines-coloring",
+      title: "Valentine's Day Coloring Book for Kids",
+      subtitle: "50 Sweet Designs with Cute Animals and Hearts",
+      category: "coloring",
+      number: 5,
+      asin: "",
+      cover: "assets/covers/valentines-coloring.webp",
+      previews: [
+        "assets/previews/valentines-coloring-1.webp",
+        "assets/previews/valentines-coloring-2.webp",
+        "assets/previews/valentines-coloring-3.webp",
+        "assets/previews/valentines-coloring-4.webp"
+      ],
+      ages: "4–6",
+      pages: 120,
+      size: "8.5 × 11 in paperback",
+      added: "2026-12-01",
+      description: "50 sweet pages to color for Valentine's Day! Cuddly animal friends hugging big hearts, heart balloons in the sky, yummy sweet treats, ocean friends and happy Valentine surprises, in 5 themed sections. A lovely classroom Valentine's gift.",
+      highlights: [
+        "50 Valentine's designs in 5 themes: cuddly friends, love is in the air, sweet treats, ocean hugs, happy Valentine's Day",
+        "All about friendship and kindness, a great classroom gift",
+        "Big, bold, simple designs on single-sided pages",
+        "A Test Your Colors page and a Coloring Champion certificate"
+      ],
+      review: "valentines-coloring/"
+    },
     /* NEW BOOKS: tools/add_book.py inserts new entries here */
   ],
 

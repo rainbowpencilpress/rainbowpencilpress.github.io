@@ -311,7 +311,7 @@ window.RPP = {
       subtitle: "50 Sweet Designs with Cute Animals and Hearts",
       category: "coloring",
       number: 5,
-      asin: "",
+      asin: "B0HTF11RDT",
       cover: "assets/covers/valentines-coloring.webp",
       previews: [
         "assets/previews/valentines-coloring-1.webp",

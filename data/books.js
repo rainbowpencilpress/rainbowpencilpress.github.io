@@ -332,6 +332,60 @@ window.RPP = {
       ],
       review: "valentines-coloring/"
     },
+    {
+      id: "100th-day",
+      title: "100th Day of School Activity Book for Kids",
+      subtitle: "Counting to 100, Number Tracing, Mazes, Word Search, Dot-to-Dot and Coloring",
+      category: "coloring",
+      number: 6,
+      asin: "B0HV5657DP",
+      cover: "assets/covers/100th-day.webp",
+      previews: [
+        "assets/previews/100th-day-1.webp",
+        "assets/previews/100th-day-2.webp",
+        "assets/previews/100th-day-3.webp",
+        "assets/previews/100th-day-4.webp"
+      ],
+      ages: "5–7",
+      pages: 100,
+      size: "8.5 × 11 in paperback",
+      added: "2026-12-08",
+      description: "Celebrate 100 days of learning! Count to 100, trace the numbers from 1 to 100, solve mazes, word searches and dot-to-dots, write and draw, make a 100th Day crown and glasses, and color 10 party pages with cute animal friends. For kindergarten and 1st grade, with an answer key for grown-ups.",
+      highlights: [
+        "Count to 100 with charts, ten-frames and counting by 2s, 5s and 10s",
+        "10 mazes, 6 dot-to-dots and 4 word searches",
+        "Make a 100th Day crown and glasses",
+        "10 coloring pages, a 100 Days Smarter certificate and an answer key"
+      ],
+      review: "100th-day/"
+    },
+    {
+      id: "valentines-seek-find",
+      title: "Valentine's Day Seek and Find Activity Book for Kids",
+      subtitle: "Can You Find It? Search and Find Games, Shadow Matching and 24 Classroom Valentine Cards to Color and Cut - Ages 3-6",
+      category: "coloring",
+      number: 7,
+      asin: "",
+      cover: "assets/covers/valentines-seek-find.webp",
+      previews: [
+        "assets/previews/valentines-seek-find-1.webp",
+        "assets/previews/valentines-seek-find-2.webp",
+        "assets/previews/valentines-seek-find-3.webp",
+        "assets/previews/valentines-seek-find-4.webp"
+      ],
+      ages: "3–6",
+      pages: 40,
+      size: "8.5 × 11 in paperback, full color",
+      added: "2026-12-05",
+      description: "Hearts, hugs and hide-and-seek fun! Little kids hunt for cute Valentine's friends and treats on 12 Can You Find? pages from easy to tricky, then play letter hunts, counting, shadow matching and odd-one-out games. 24 friendship cards to color, cut and give to classmates. Printed in full color, with answer pages for grown-ups.",
+      highlights: [
+        "12 Can You Find? pages, from easy to tricky",
+        "Letter hunts, counting, shadow matching and odd-one-out games",
+        "24 friendship cards to color, cut and give to classmates",
+        "Printed in full color, with answer pages for grown-ups"
+      ],
+      review: "valentines-seek-find/"
+    },
     /* NEW BOOKS: tools/add_book.py inserts new entries here */
   ],
 

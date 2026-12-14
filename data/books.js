@@ -362,10 +362,10 @@ window.RPP = {
     {
       id: "valentines-seek-find",
       title: "Valentine's Day Seek and Find Activity Book for Kids",
-      subtitle: "Can You Find It? Search and Find Games, Shadow Matching and 24 Classroom Valentine Cards to Color and Cut - Ages 3-6",
+      subtitle: "Can You Find It? Search and Find Games, Shadow Matching, Counting and Odd One Out Puzzles - Ages 3-6",
       category: "coloring",
       number: 7,
-      asin: "",
+      asin: "B0HW33C8NH",
       cover: "assets/covers/valentines-seek-find.webp",
       previews: [
         "assets/previews/valentines-seek-find-1.webp",
@@ -377,14 +377,69 @@ window.RPP = {
       pages: 40,
       size: "8.5 × 11 in paperback, full color",
       added: "2026-12-05",
-      description: "Hearts, hugs and hide-and-seek fun! Little kids hunt for cute Valentine's friends and treats on 12 Can You Find? pages from easy to tricky, then play letter hunts, counting, shadow matching and odd-one-out games. 24 friendship cards to color, cut and give to classmates. Printed in full color, with answer pages for grown-ups.",
+      description: "Hearts, hugs and hide-and-seek fun! Little kids hunt for cute Valentine's friends and treats on 12 Can You Find? pages from easy to tricky, then play letter hunts, counting, shadow matching and odd-one-out games, plus a bonus color-and-cut Valentine craft. Printed in full color, with answer pages for grown-ups.",
       highlights: [
         "12 Can You Find? pages, from easy to tricky",
         "Letter hunts, counting, shadow matching and odd-one-out games",
-        "24 friendship cards to color, cut and give to classmates",
+        "A Super Seeker! certificate and a bonus color-and-cut craft",
         "Printed in full color, with answer pages for grown-ups"
       ],
       review: "valentines-seek-find/"
+    },
+    {
+      id: "dino-123",
+      title: "Dino 123 Counting & Coloring Book",
+      subtitle: "Count, Trace and Color Numbers 1 to 20 with Cute Dinosaurs - For Kids Ages 3-6",
+      category: "coloring",
+      number: 8,
+      asin: "B0HW3CF1KH",
+      cover: "assets/covers/dino-123.webp",
+      previews: [
+        "assets/previews/dino-123-1.webp",
+        "assets/previews/dino-123-2.webp",
+        "assets/previews/dino-123-3.webp",
+        "assets/previews/dino-123-4.webp"
+      ],
+      ages: "3–6",
+      pages: 92,
+      size: "8.5 × 11 in paperback",
+      added: "2026-12-14",
+      description: "Count from 1 to 20 with friendly dinosaurs! Every number gets a big bubble number page with a cute dinosaur to color, and a count-and-color page with exactly that many pictures, from 1 big volcano to 20 little fish. Then kids trace the number and the number word.",
+      highlights: [
+        "A big number page for every number from 1 to 20",
+        "Count and color pages with 1 to 20 cute pictures",
+        "Trace every number and number word",
+        "Big, bold, simple designs for little hands",
+        "Single-sided pages to prevent bleed-through"
+      ],
+      review: "dino-123/"
+    },
+    {
+      id: "christmas-seek-find",
+      title: "Christmas Seek and Find Activity Book for Kids",
+      subtitle: "Can You Find It? Search and Find Games, Shadow Matching, Counting and Odd One Out Puzzles - Ages 3-6",
+      category: "coloring",
+      number: 9,
+      asin: "B0HW3RRP45",
+      cover: "assets/covers/christmas-seek-find.webp",
+      previews: [
+        "assets/previews/christmas-seek-find-1.webp",
+        "assets/previews/christmas-seek-find-2.webp",
+        "assets/previews/christmas-seek-find-3.webp",
+        "assets/previews/christmas-seek-find-4.webp"
+      ],
+      ages: "3–6",
+      pages: 40,
+      size: "8.5 × 11 in paperback, full color",
+      added: "2026-12-14",
+      description: "Presents, snowflakes and hide-and-seek fun! Little kids hunt for Santa, snowmen, reindeer, penguins and presents on 12 Can You Find? pages from easy to tricky, then play letter hunts, counting, shadow matching and odd-one-out games, plus a bonus color-and-cut Christmas craft. Printed in full color, with answer pages for grown-ups.",
+      highlights: [
+        "12 Can You Find? pages, from easy to tricky",
+        "Letter hunts, counting, shadow matching and odd-one-out games",
+        "A Super Seeker! certificate and a bonus color-and-cut craft",
+        "Printed in full color, with answer pages for grown-ups"
+      ],
+      review: "christmas-seek-find/"
     },
     /* NEW BOOKS: tools/add_book.py inserts new entries here */
   ],

@@ -9,7 +9,7 @@
 
    Fields of a book
      id          short name, also the QR review folder (e.g. "tikko-italy")
-     category    one of the category ids below: "tikko", "feelings", "coloring"
+     category    one of the category ids below: "tikko", "feelings", "coloring", "adults"
      number      number inside its series (books are sorted by it)
      asin        Amazon ASIN of the PAPERBACK. Leave "" while the book is not live yet:
                  the site then shows "Coming soon" instead of "Buy on Amazon".
@@ -86,6 +86,24 @@ window.RPP = {
         "Thick outlines that are easy to color",
         "Single-sided pages, so markers don’t bleed through",
         "Bonus pages: Test Your Colors and a Coloring Champion certificate"
+      ]
+    },
+    {
+      id: "adults",
+      name: "Puzzles for Adults",
+      short: "For adults",
+      series: "",
+      color: "#1F5668",
+      tint: "#FFF3DA",
+      ages: "",
+      scene: "assets/scenes/train-tracks-adults.webp",
+      sceneAlt: "A vintage train curving through coral and golden fields",
+      mascot: "",
+      blurb: "Logic puzzles made for adults, for quiet hours with a pencil.",
+      inside: [
+        "Easy to Expert",
+        "A hint for every puzzle",
+        "Full solutions at the back"
       ]
     }
   ],
@@ -440,6 +458,34 @@ window.RPP = {
         "Printed in full color, with answer pages for grown-ups"
       ],
       review: "christmas-seek-find/"
+    },
+    {
+      id: "train-tracks-adults",
+      title: "Train Track Puzzle Book for Adults",
+      subtitle: "200 Logic Puzzles in 4 Styles, Easy to Expert: Routes, Loops, Station Stops and Double Lines, with Hints and Full Solutions",
+      category: "adults",
+      number: 1,
+      asin: "B0HXY9QXNR",
+      cover: "assets/covers/train-tracks-adults.webp",
+      previews: [
+        "assets/previews/train-tracks-adults-1.webp",
+        "assets/previews/train-tracks-adults-2.webp",
+        "assets/previews/train-tracks-adults-3.webp",
+        "assets/previews/train-tracks-adults-4.webp"
+      ],
+      ages: "",
+      pages: 138,
+      size: "6 × 9 in paperback",
+      added: "2026-12-27",
+      description: "Read the numbers, find the logic and lay the track, square by square. This book holds 200 Train Track puzzles for adults in four styles: a route from A to B, a closed loop, a line that calls at numbered stations, and two lines at once. Each style starts gently and climbs to Expert.",
+      highlights: [
+        "200 logic puzzles in four styles, on 6 x 6, 8 x 8 and 10 x 10 grids",
+        "A hint for every puzzle, in its own section",
+        "One solution each, found by logic alone",
+        "No more than two puzzles on a page, with space for notes",
+        "Full solutions at the back"
+      ],
+      review: "train-tracks-adults/"
     },
     /* NEW BOOKS: tools/add_book.py inserts new entries here */
   ],

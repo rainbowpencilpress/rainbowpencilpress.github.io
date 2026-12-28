@@ -487,6 +487,61 @@ window.RPP = {
       ],
       review: "train-tracks-adults/"
     },
+    {
+      id: "dino-letter-tracing",
+      title: "Dinosaur Letter Tracing Workbook",
+      subtitle: "Trace and Write the ABCs with Cute Dinosaurs - Uppercase and Lowercase Letters, Pre-Writing Lines and Dino Words - For Kids Ages 3-5",
+      category: "coloring",
+      number: 11,
+      asin: "B0HY45GPNK",
+      cover: "assets/covers/dino-letter-tracing.webp",
+      previews: [
+        "assets/previews/dino-letter-tracing-1.webp",
+        "assets/previews/dino-letter-tracing-2.webp",
+        "assets/previews/dino-letter-tracing-3.webp",
+        "assets/previews/dino-letter-tracing-4.webp"
+      ],
+      ages: "3–5",
+      pages: 102,
+      size: "8.5 × 11 in paperback",
+      added: "2026-12-28",
+      description: "Learn to write the ABCs with friendly dinosaurs! Warm-up lines get little hands ready, then every letter from A to Z gets a big uppercase page and a lowercase page with numbered arrows, a cute dinosaur or picture word to color, and clear writing lines. Dino egg hunts, letter paths and review games make practice fun.",
+      highlights: [
+        "Uppercase and lowercase letters from A to Z, with numbered arrows",
+        "Pre-writing warm-ups: straight, slanted, zigzag and wavy lines, loops and circles",
+        "26 cute dinosaurs and picture words to color",
+        "Dino egg hunts, letter paths, letter matching and missing-letter games",
+        "A Super Writer! certificate at the end"
+      ],
+      review: "dino-letter-tracing/"
+    },
+    {
+      id: "monster-truck-coloring",
+      title: "Monster Truck Coloring Book for Kids",
+      subtitle: "50 Big, Bold Designs with Huge Wheels, Jumps and Mud",
+      category: "coloring",
+      number: 13,
+      asin: "B0HY42YL24",
+      cover: "assets/covers/monster-truck-coloring.webp",
+      previews: [
+        "assets/previews/monster-truck-coloring-1.webp",
+        "assets/previews/monster-truck-coloring-2.webp",
+        "assets/previews/monster-truck-coloring-3.webp",
+        "assets/previews/monster-truck-coloring-4.webp"
+      ],
+      ages: "4–8",
+      pages: 120,
+      size: "8.5 × 11 in paperback",
+      added: "2026-12-28",
+      description: "50 big pages full of monster truck action! Giant trucks flying off ramps, doing wheelies and backflips, splashing through mud, climbing dunes and snowy hills, big-wheel helpers like a fire truck and a tow truck, and the big monster truck show, in 5 themed sections.",
+      highlights: [
+        "50 monster truck designs in 5 themes: big wheels, jumps and stunts, off-road adventures, big-wheel helpers, monster truck show",
+        "Only made-up trucks: no brands, no characters, no scary stuff",
+        "Big, bold, simple designs on single-sided pages",
+        "A Test Your Colors page and a Coloring Champion certificate"
+      ],
+      review: "monster-truck-coloring/"
+    },
     /* NEW BOOKS: tools/add_book.py inserts new entries here */
   ],
 
